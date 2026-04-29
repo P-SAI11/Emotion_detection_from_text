@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+tensorflow
+keras
+xgboost
+seaborn
+streamlit  # if doing demo
